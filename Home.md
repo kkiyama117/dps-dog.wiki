@@ -4,8 +4,8 @@ denops doc generator(仮設計)
 
 ## Table of contents
 
-- [Design](../design.md)
-- [Specifications](../spec.md)
+- [Design](./design)
+- [Specifications](./spec)
 - [Related projects](#related-projects)
 
 ## Related projects
