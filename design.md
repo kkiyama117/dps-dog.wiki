@@ -2,4 +2,18 @@ TBD
 
 取り急ぎ
 
-<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">以下イメージ<br>・ありすえさんの紹介してくれたものはswcとserdeを使っている<br>・一方deno lspはlspowerだがpubなmodが少なくそのまま使えない</p>&mdash; 緋村罵倒祭 (@Muskuarede) <a href="https://twitter.com/Muskuarede/status/1401876908569108489?ref_src=twsrc%5Etfw">June 7, 2021</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+## main flow
+
+Source -> (parse) -> token -> (extract metadata and doc text) -> structures ->(generate with template) -> vim help
+
+## Concept
+  - Generate struct to use intermediate products.
+  - Each data type is compatible with or convert to types from other plugins.
+  - Can call public functions of this from vim as denops plugin.
+
+## impl reference and expired from ...
+
+  - deno doc
+  - deno lsp
+  - rust-analyzer
+  - docvim
